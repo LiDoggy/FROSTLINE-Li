@@ -1,6 +1,6 @@
 [![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![Rank](https://make.fun/badge/best-curling-game-20261228-2125/LiDoggy/frostline-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![Reward](https://make.fun/badge/best-curling-game-20261228-2125/LiDoggy/frostline-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![Rank](https://make.fun/badge/best-curling-game-20261228-2125/LiDoggy/FROSTLINE-Li/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![Reward](https://make.fun/badge/best-curling-game-20261228-2125/LiDoggy/FROSTLINE-Li/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
 
 [Make the best curling game on make.fun](https://make.fun/bounty/best-curling-game-20261228-2125)
 
