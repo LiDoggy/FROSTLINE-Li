@@ -1,0 +1,26 @@
+# Build / verification output
+_out/
+out/
+dist/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Secrets & wallets — NEVER commit!
+.env
+.env.*
+*.key
+*.pem
+*private*
+*secret*
+*seed*
+id.json
+wallet*.json
+keypair*.json
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
